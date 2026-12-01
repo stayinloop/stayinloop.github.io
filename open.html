@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>How to open Loop</title>
+<style>
+:root{--bg:#f5f5f7;--card:#fff;--fg:#1d1d1f;--fg2:#6e6e73;--line:rgba(0,0,0,.1);--blue:#0a7aff;--accent:#5b4df0}
+@media (prefers-color-scheme:dark){:root{--bg:#1c1c1e;--card:#2c2c2e;--fg:#f5f5f7;--fg2:#a1a1a6;--line:rgba(255,255,255,.12)}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:15px/1.5 -apple-system,BlinkMacSystemFont,"SF Pro Text","Helvetica Neue",sans-serif;padding:32px max(16px,env(safe-area-inset-left))}
+main{max-width:680px;margin:0 auto}
+h1{font-size:28px;margin:0 0 6px;letter-spacing:-.01em}
+.lead{color:var(--fg2);margin:0 0 24px}
+.step{display:grid;grid-template-columns:36px 1fr;gap:14px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px;margin-bottom:12px}
+.n{width:32px;height:32px;border-radius:50%;background:var(--accent);color:#fff;font-weight:700;display:grid;place-items:center}
+.step h2{font-size:17px;margin:4px 0 6px}
+.step p{margin:0 0 10px;color:var(--fg2)}
+kbd{font:inherit;font-weight:600;color:var(--fg);background:rgba(127,127,127,.15);border-radius:6px;padding:1px 6px}
+.mock{border:1px solid var(--line);border-radius:12px;padding:14px;background:rgba(127,127,127,.06);font-size:13px}
+.dlg{max-width:300px;margin:0 auto;text-align:center;background:var(--card);border-radius:12px;padding:16px;box-shadow:0 8px 30px rgba(0,0,0,.18)}
+.dlg b{display:block;margin:6px 0 4px}.dlg small{color:var(--fg2);display:block;margin-bottom:12px}
+.btns{display:flex;gap:8px;justify-content:center}.mb{padding:5px 14px;border-radius:7px;background:rgba(127,127,127,.18);font-weight:600}.mb.hl{outline:3px solid #ff9f0a;outline-offset:2px}
+.mb.blue{background:var(--blue);color:#fff}
+.row{display:flex;align-items:center;justify-content:space-between;gap:10px;background:var(--card);border-radius:10px;padding:10px 12px}
+.go{display:inline-block;margin-top:4px;background:var(--blue);color:#fff;text-decoration:none;font-weight:600;padding:10px 18px;border-radius:10px}
+.note{color:var(--fg2);font-size:13px;margin-top:18px}
+.icon{width:40px;height:40px;border-radius:10px;background:linear-gradient(135deg,#7b6cff,#ff6bb5);margin:0 auto}
+</style>
+</head>
+<body>
+<main>
+  <h1>How to open Loop the first time</h1>
+  <p class="lead">Your Mac double-checks apps that don't come from the App Store. Loop is safe. You only need to allow it once, and it takes about 30 seconds.</p>
+
+  <section class="step"><div class="n">1</div><div>
+    <h2>Drag Loop into Applications</h2>
+    <p>In the Loop window, drag the Loop icon onto the Applications folder.</p>
+  </div></section>
+
+  <section class="step"><div class="n">2</div><div>
+    <h2>Try to open Loop, then click Done</h2>
+    <p>Open Loop from your Applications folder. Your Mac shows a message like this. Click <kbd>Done</kbd>. That's expected.</p>
+    <div class="mock"><div class="dlg"><div class="icon"></div><b>“Loop” Not Opened</b><small>Apple could not verify “Loop” is free of malware that may harm your Mac or compromise your privacy.</small><div class="btns"><span class="mb hl">Done</span><span class="mb">Move to Trash</span></div></div></div>
+    <p style="margin-top:10px">Don't click Move to Trash.</p>
+  </div></section>
+
+  <section class="step"><div class="n">3</div><div>
+    <h2>Open Privacy &amp; Security and click “Open Anyway”</h2>
+    <p>Click the button below (or open <kbd>System Settings</kbd> › <kbd>Privacy &amp; Security</kbd>). Scroll down to the <b>Security</b> section. Next to “Loop was blocked…” click <kbd>Open Anyway</kbd>.</p>
+    <a class="go" href="x-apple.systempreferences:com.apple.preference.security?General">Open Privacy &amp; Security</a>
+    <div class="mock" style="margin-top:12px"><div class="row"><span>“Loop” was blocked to protect your Mac.</span><span class="mb hl">Open Anyway</span></div></div>
+  </div></section>
+
+  <section class="step"><div class="n">4</div><div>
+    <h2>Confirm with your Mac password</h2>
+    <p>Enter your Mac password (or use Touch ID), then click <kbd>Open Anyway</kbd> one more time. Loop opens, and from now on it opens normally.</p>
+  </div></section>
+
+  <p class="note">Don't see “Open Anyway”? Try opening Loop once more, then go back to Privacy &amp; Security. The button only shows for about an hour after your Mac blocks it. Still stuck? Reply to whoever sent you Loop and we'll help.</p>
+</main>
+</body>
+</html>

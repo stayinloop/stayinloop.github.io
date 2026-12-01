@@ -35,28 +35,38 @@
     <img src="icon.png" alt="Loop app icon">
     <h1>Loop for Mac</h1>
     <p class="lead">Your goals, to-dos and notes, right on your desktop.</p>
-    <a class="dl" href="Loop.dmg">Download Loop</a>
+    <a class="dl" href="Loop.dmg" id="dl">Download Loop</a>
     <p class="fine">Free · Works on any Mac with macOS 11 or newer</p>
   </header>
 
-  <h2>Install it in five steps</h2>
-  <ol>
-    <li><b>Open the download</b><span>Double-click <kbd>Loop.dmg</kbd> in your Downloads folder.</span></li>
-    <li><b>Drag Loop into Applications</b><span>In the window that opens, drag the Loop icon onto the Applications folder.</span></li>
-    <li><b>Allow it once</b><span>Open Loop from Applications. Your Mac will say <kbd>"Apple could not verify Loop"</kbd>. That's expected for apps from outside the App Store. Click <kbd>Done</kbd>, then open <kbd>System Settings → Privacy &amp; Security</kbd>, scroll down to where it says Loop was blocked, and click <kbd>Open Anyway</kbd>. Enter your Mac password, then click <kbd>Open Anyway</kbd> once more. You only do this the first time.</span></li>
-    <li><b>Create your account</b><span>Loop asks you to make a free account (name, email and password). Your board is saved to it, so it's safe and can come back on any Mac. A quick tour shows you around.</span></li>
-    <li><b>You're in</b><span>Loop becomes your desktop. Your board is clickable whenever no app window covers it. Press and hold anywhere to edit. Want it to be wallpaper only? Choose <kbd>Wallpaper Only</kbd> from the Loop icon in the menu bar (or press <kbd>⌘I</kbd>).</span></li>
-  </ol>
-
-  <h2>Clean up your desktop</h2>
-  <ol>
-    <li><b>Start editing</b><span>Your board is clickable right away. Press and hold anywhere on it (or press <kbd>E</kbd>) to edit.</span></li>
-    <li><b>Add a Files folder</b><span>Click <kbd>Widgets</kbd>, pick <kbd>Files</kbd> under Plan &amp; track, and place the folder on your board. It looks just like a folder on your desktop.</span></li>
-    <li><b>Tidy my desktop</b><span>Press <kbd>Done</kbd>, click the folder to open it, and choose <kbd>Move</kbd> on "Move everything on your desktop into Loop?". When your Mac asks whether Loop can use your Desktop and Documents folders, click <kbd>Allow</kbd>.</span></li>
-  </ol>
-  <p class="note">Everything moves to Documents › Desktop Files, and the folder on your board opens it. Click a file to open it, or use <kbd>Choose folder…</kbd> to make any folder icon show a different Mac folder. Nothing is deleted, and <kbd>Put everything back on the desktop</kbd> in the folder's <kbd>…</kbd> menu returns it all. Leave "Keep it tidy" on and new files (screenshots, saved downloads) move in by themselves. Until Loop is signed by Apple, your Mac may ask for folder access again after an update.</p>
+  <h2>See how it works</h2>
+  <div class="vid"><iframe src="walkthrough.html?embed" title="How to download and open Loop" loading="lazy"></iframe></div>
+  <style>.vid{border-radius:16px;overflow:hidden;background:#0f0f14;margin:0 0 8px}.vid iframe{display:block;width:100%;aspect-ratio:16/14.2;border:0}</style>
+  <h2>Opening it the first time</h2>
+  <p class="note">After you click Download Loop, a short guide shows you how to open it. Your Mac asks you to allow Loop once in Privacy &amp; Security. <a href="open.html">See the guide again</a>.</p>
 
   <p class="note">Your board is saved to your Loop account. Forgot your password? Choose "Forgot password?" on Loop's sign-in screen. Want to connect Canvas or Claude, show Loop on every screen or open it when your Mac starts? Those are all in the Loop menu bar menu.</p>
 </main>
+<div id="howto" class="howto" hidden role="dialog" aria-modal="true" aria-label="How to open Loop">
+  <div class="howbox"><div class="howbar"><b>Your download has started. Here's how to open Loop the first time.</b><button type="button" id="howx" aria-label="Close">×</button></div>
+  <iframe src="open.html" title="How to open Loop"></iframe></div>
+</div>
+<style>
+.howto{position:fixed;inset:0;background:rgba(0,0,0,.45);display:flex;align-items:center;justify-content:center;padding:16px;z-index:50}
+.howto[hidden]{display:none}
+.howbox{width:min(720px,100%);height:min(86vh,900px);background:#fff;border-radius:16px;overflow:hidden;display:flex;flex-direction:column;box-shadow:0 30px 80px rgba(0,0,0,.35)}
+.howbar{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 16px;border-bottom:1px solid rgba(0,0,0,.08);font-size:14px}
+.howbar button{border:0;background:rgba(0,0,0,.06);width:30px;height:30px;border-radius:50%;font-size:18px;cursor:pointer;flex:none}
+.howbox iframe{flex:1;border:0;width:100%}
+@media (prefers-color-scheme:dark){.howbox{background:#1c1c1e;color:#f5f5f7}.howbar{border-color:rgba(255,255,255,.1)}.howbar button{background:rgba(255,255,255,.12);color:#fff}}
+</style>
+<script>
+(function(){var m=document.getElementById('howto');
+document.getElementById('dl').addEventListener('click',function(){setTimeout(function(){m.hidden=false;},400);});
+document.getElementById('howx').addEventListener('click',function(){m.hidden=true;});
+m.addEventListener('click',function(e){if(e.target===m)m.hidden=true;});
+addEventListener('keydown',function(e){if(e.key==='Escape')m.hidden=true;});})();
+</script>
+
 </body>
 </html>
