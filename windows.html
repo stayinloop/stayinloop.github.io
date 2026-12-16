@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Loop for Windows (beta)</title>
+<meta name="description" content="Loop puts your board right on your Windows desktop.">
+<link rel="icon" href="icon.png">
+<style>
+  :root { --bg:#fafafa; --card:#fff; --ink:#111; --soft:#666; --line:#e6e6e6; --btn:#111; --btnInk:#fff; }
+  @media (prefers-color-scheme: dark) { :root { --bg:#0b0b0b; --card:#161616; --ink:#f2f2f2; --soft:#9a9a9a; --line:#2a2a2a; --btn:#fff; --btnInk:#111; } }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--ink); font:16px/1.55 "Segoe UI", -apple-system, BlinkMacSystemFont, "Inter", system-ui, sans-serif; }
+  main { max-width:620px; margin:0 auto; padding:64px 20px 80px; }
+  header { text-align:center; }
+  header img { width:112px; height:112px; border-radius:24px; }
+  h1 { font-size:40px; letter-spacing:-.02em; margin:18px 0 6px; }
+  .tag { display:inline-block; font-size:13px; font-weight:600; border:1px solid var(--line); border-radius:999px; padding:2px 10px; color:var(--soft); vertical-align:middle; margin-left:6px; }
+  .lead { color:var(--soft); font-size:18px; margin:0 0 28px; }
+  .dl { display:inline-block; background:var(--btn); color:var(--btnInk); text-decoration:none; font-weight:600; font-size:18px; padding:15px 30px; border-radius:999px; }
+  .dl:hover { opacity:.88; }
+  .fine { color:var(--soft); font-size:14px; margin-top:12px; }
+  h2 { font-size:22px; margin:56px 0 16px; }
+  ol { list-style:none; padding:0; margin:0; counter-reset:s; }
+  li { counter-increment:s; background:var(--card); border:1px solid var(--line); border-radius:16px; padding:18px 20px 18px 66px; margin-bottom:12px; position:relative; }
+  li::before { content:counter(s); position:absolute; left:20px; top:17px; width:30px; height:30px; border-radius:50%; background:var(--btn); color:var(--btnInk); font-weight:700; display:grid; place-items:center; font-size:15px; }
+  li b { display:block; font-size:17px; margin-bottom:2px; }
+  li span { color:var(--soft); }
+  .note { border-left:3px solid var(--ink); padding:2px 0 2px 16px; color:var(--soft); margin-top:20px; }
+  a { color:inherit; }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <img src="icon.png" alt="Loop app icon">
+    <h1>Loop for Windows <span class="tag">Beta</span></h1>
+    <p class="lead">Your goals, to-dos and notes, right on your desktop.</p>
+    <a class="dl" href="Loop-Windows.exe" download>Download Loop for Windows</a>
+    <p class="fine">Free · Windows 10 or 11 (64-bit) · Loop 1.9.27</p>
+  </header>
+
+  <h2>Installing it</h2>
+  <ol>
+    <li><b>Open the download</b><span>Double-click <strong>Loop-Windows.exe</strong> in your Downloads. It installs just for you, so no admin password is needed.</span></li>
+    <li><b>Get past the blue warning</b><span>This beta isn't signed yet, so Windows says "Windows protected your PC". Click <strong>More info</strong>, then <strong>Run anyway</strong>. Your browser may also ask you to keep the file: choose <strong>Keep</strong>.</span></li>
+    <li><b>Loop becomes your desktop</b><span>Click and type right on it. Your other windows stay on top of it as usual.</span></li>
+    <li><b>Find the Loop icon</b><span>It's in the taskbar tray next to the clock, sometimes behind the <strong>^</strong> arrow. From there: Wallpaper Only, Show on All Displays, Open at Login, Sign In and Quit.</span></li>
+  </ol>
+
+  <p class="note">This is a beta. Apple Calendar and Apple Reminders are Mac only; on Windows the Reminders widget keeps its list in Loop. Windows doesn't update itself yet, so come back here for new versions. Found something off? Send a screenshot to the person who shared this page.</p>
+  <p class="note">On a Mac? <a href="./">Get Loop for Mac</a>.</p>
+</main>
+</body>
+</html>
